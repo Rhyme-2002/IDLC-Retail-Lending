@@ -1,0 +1,15 @@
+portfolio_monthly.csv - column descriptions
+
+One row per loan account per month, showing the account at month end. All amounts are in Bangladeshi taka (BDT).
+An account appears every month from the month it is disbursed until the month it is closed.
+An account 90 or more days past due is in default. Accounts in default stay on the book until they are repaid or settled.
+
+month                  Calendar month of the snapshot (YYYY-MM)
+loan_account_number    Unique loan account number
+product                Personal loan, Car loan or Credit card
+region                 Region of the branch that holds the account
+disbursement_date      Date the loan was given (for credit cards, the date the card was opened)
+disbursed_amount_bdt   Amount of the loan when given (for credit cards, the credit limit)
+outstanding_bdt        Amount still owed at month end (0 if closed this month)
+days_past_due          Days the oldest unpaid instalment is overdue at month end (0 = up to date)
+status                 Active, or Closed (fully repaid or settled this month)

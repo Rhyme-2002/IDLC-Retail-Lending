@@ -1,0 +1,18 @@
+applications.csv - column descriptions
+
+Each row is one customer who applied for and received a personal loan between January 2023 and June 2024.
+Amounts are in Bangladeshi taka (BDT).
+
+customer_id          Unique customer identifier
+application_date     Date the customer applied for the loan (YYYY-MM-DD)
+age                  Customer's age in years at application
+monthly_income       Customer's monthly income in BDT, as stated on the application
+employment_years     Years with current employer, as stated on the application
+loan_amount          Amount of the loan in BDT
+loan_term_months     Length of the loan in months
+existing_loans       Number of other loans the customer had at application (from the credit bureau)
+past_late_payments   Number of late payments on other loans in the 2 years before application (from the credit bureau)
+region               Region of the branch where the customer applied
+default_date         Date the customer first reached 90 days past due, if they did
+collection_calls     Number of calls from the collections team
+defaulted            1 = the customer reached 90 or more days past due at any point (default); 0 = did not
