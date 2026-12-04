@@ -4,7 +4,7 @@ An interactive R Shiny dashboard for exploring monthly retail lending portfolio 
 
 ## Live Demo
 
-[**Click here to open the dashboard**]([PASTE-YOUR-APP-LINK-HERE](https://rhyme-idlc-retail-lending.share.connect.posit.cloud))
+[**Click here to open the dashboard**](https://rhyme-idlc-retail-lending.share.connect.posit.cloud)
 
 ## Overview
 
